@@ -139,7 +139,7 @@ The following table shows the types of generative AI assistance that are availab
 </tr>
 <tr class="odd">
 <th><blockquote>
-<strong>Important:</strong> Gemini CLI is not optimized for the latest Gemini models. For the best coding experience with Gemini models, use <a href="https://antigravity.google/product/antigravity-cli">Antigravity CLI</a> .
+<strong>Important:</strong> Gemini CLI is not optimized for the latest Gemini models. For the best coding experience with Gemini models, use <a href="https://antigravity.google/product/antigravity-cli/">Antigravity CLI</a> .
 </blockquote>
 <p><a href="https://docs.cloud.google.com/gemini/docs/quotas">Quota</a> for using <a href="https://docs.cloud.google.com/gemini/docs/codeassist/gemini-cli">Gemini CLI</a> .</p></th>
 <td></td>

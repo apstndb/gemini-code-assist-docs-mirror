@@ -18,7 +18,7 @@ Your existing subscriptions will continue to have access to Gemini Code Assist u
 
 - Existing Gemini Enterprise subscriptions will retain the their Gemini Code Assist entitlement until March 31, 2027.
 
-Going forward, agentic coding assistance will be available through [Antigravity](https://antigravity.google/docs/home/) , which is included in [Gemini Enterprise editions](https://cloud.google.com/gemini-enterprise) . You should plan your subscription transition to Gemini Enterprise before your plan reaches its final renewal or contract end date.
+Going forward, agentic coding assistance will be available through [Antigravity](https://antigravity.google/docs/overview/) , which is included in [Gemini Enterprise editions](https://cloud.google.com/gemini-enterprise) . You should plan your subscription transition to Gemini Enterprise before your plan reaches its final renewal or contract end date.
 
 ## FAQs
 
@@ -28,7 +28,7 @@ See [Antigravity IDE extensions](https://antigravity.google/docs/ide/extensions/
 
 **How do I migrate from Gemini CLI to Antigravity CLI?**
 
-See our [migration guide](http://antigravity.google/docs/gcli-migration) .
+See our [migration guide](https://antigravity.google/docs/cli/gcli-migration/) .
 
 **Can I still add licenses to my existing Gemini Code Assist subscription?**
 
