@@ -60,31 +60,31 @@ An `.aiexclude` file follows the same syntax as a `.gitignore` file.
 
 The following examples demonstrate how you can configure an `.aiexclude` file:
 
-- Block all files named `apikeys.txt` at or below the directory that contains the `.aiexclude` file:
+- Exclude all files named `apikeys.txt` at or below the directory that contains the `.aiexclude` file:
 
   ```
   apikeys.txt
   ```
 
-- Block all files with the `.key` file extension at or below the directory that contains the `.aiexclude` file:
+- Exclude all files with the `.key` file extension at or below the directory that contains the `.aiexclude` file:
 
   ```
   *.key
   ```
 
-- Block only the `apikeys.txt` file at the same directory as the `.aiexclude` file, but not any subdirectories:
+- Exclude only the `apikeys.txt` file at the same directory as the `.aiexclude` file, but not any subdirectories:
 
   ```
   /apikeys.txt
   ```
 
-- Block all files in the directory `my/sensitive/dir` and all subdirectories. The path should be relative to the directory that contains the `.aiexclude` file.
+- Exclude all files in the directory `my/excluded/dir` and all subdirectories. The path should be relative to the directory that contains the `.aiexclude` file.
 
   ```
-  my/sensitive/dir/
+  my/excluded/dir/
   ```
 
-- Blocks all the files in directory `foo` and its subdirectories except file named `bar.txt` in the foo directory.
+- Exclude all the files in directory `foo` and its subdirectories, except the file named `bar.txt` in the `foo` directory.
 
   ```
   foo/*
