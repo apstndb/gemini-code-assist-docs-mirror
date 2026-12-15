@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the dataSharingWithGoogleSetting, run:
 
-```
+```bash
 gcloud gemini data-sharing-with-google-settings describe
 ```
 

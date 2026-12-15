@@ -22,7 +22,7 @@ EXAMPLES
 
 To update the settingBinding, run:
 
-```
+```bash
 gcloud gemini code-tools-settings setting-bindings update
 ```
 
@@ -113,19 +113,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 
@@ -143,19 +143,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --update-labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --update-labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --update-labels=path_to_file.(yaml|json)
 ```
 
@@ -167,19 +167,19 @@ Clear labels value and set to empty map.
 `--remove-labels` = `REMOVE_LABELS`  
 Remove existing value from map labels. Sets `remove_labels` value. `Shorthand Example:`
 
-```
+```bash
 --remove-labels=string,string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-labels=["string"]
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-labels=path_to_file.(yaml|json)
 ```
 

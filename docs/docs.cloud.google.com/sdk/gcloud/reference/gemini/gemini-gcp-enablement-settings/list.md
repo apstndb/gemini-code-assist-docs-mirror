@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all geminiGcpEnablementSettings, run:
 
-```
+```bash
 gcloud gemini gemini-gcp-enablement-settings list
 ```
 

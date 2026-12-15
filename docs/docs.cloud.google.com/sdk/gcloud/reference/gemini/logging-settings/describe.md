@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the loggingSetting, run:
 
-```
+```bash
 gcloud gemini logging-settings describe
 ```
 

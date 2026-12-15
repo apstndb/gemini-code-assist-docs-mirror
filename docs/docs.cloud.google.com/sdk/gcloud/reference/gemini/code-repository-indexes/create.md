@@ -24,13 +24,13 @@ EXAMPLES
 
 To create a code repository index instance `my-instance` in project `my-project` and location `us-central1` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes create my-instance --project=my-project --location=us-central1
 ```
 
 To create a code repository index instance `my-instance` in project `my-project` , location `us-central1` with your managed encryption key run:
 
-```
+```bash
 gcloud gemini code-repository-indexes create my-instance --project=my-project --location=us-central1 --kms-key=projects/*/locations/*/keyRings/*/cryptoKeys/*
 ```
 
@@ -84,19 +84,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 

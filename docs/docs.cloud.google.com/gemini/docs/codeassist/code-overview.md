@@ -389,7 +389,7 @@ This section outlines the known issues of Gemini Code Assist:
 
   If your sign-in attempts keep timing out, try adding the `cloudcode.beta.forceOobLogin` setting to your `settings.json` file:
 
-  ```
+  ```json
    "cloudcode.beta.forceOobLogin": true
   ```
 

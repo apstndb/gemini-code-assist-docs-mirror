@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all settingBindings, run:
 
-```
+```bash
 gcloud gemini data-sharing-with-google-settings setting-bindings list
 ```
 

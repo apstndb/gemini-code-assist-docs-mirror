@@ -59,6 +59,6 @@ NOTES
 
 This variant is also available:
 
-```
+```bash
 gcloud beta gemini
 ```

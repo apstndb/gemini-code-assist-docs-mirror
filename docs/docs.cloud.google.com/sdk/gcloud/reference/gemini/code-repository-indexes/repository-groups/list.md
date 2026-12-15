@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all repository groups of a code repository index instance `my-instance` in project `my-project` and location `us-central1` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups list --code-repository-index=my-instance --project=my-project --location=us-central1
 ```
 

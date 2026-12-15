@@ -22,7 +22,7 @@ EXAMPLES
 
 To cancel the operation, run:
 
-```
+```bash
 gcloud gemini operations cancel
 ```
 

@@ -22,7 +22,7 @@ EXAMPLES
 
 To update the codeToolsSetting, run:
 
-```
+```bash
 gcloud gemini code-tools-settings update
 ```
 
@@ -96,19 +96,19 @@ Overridden URI, if allowed by Tool.
 
 `Shorthand Example:`
 
-```
+```bash
 --enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string --enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --enabled-tool='[{"accountConnector": "string", "config": [{"key": "string", "value": "string"}], "handle": "string", "tool": "string", "uriOverride": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --enabled-tool=path_to_file.(yaml|json)
 ```
 
@@ -141,19 +141,19 @@ Overridden URI, if allowed by Tool.
 
 `Shorthand Example:`
 
-```
+```bash
 --add-enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string --add-enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --add-enabled-tool='[{"accountConnector": "string", "config": [{"key": "string", "value": "string"}], "handle": "string", "tool": "string", "uriOverride": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --add-enabled-tool=path_to_file.(yaml|json)
 ```
 
@@ -188,19 +188,19 @@ Overridden URI, if allowed by Tool.
 
 `Shorthand Example:`
 
-```
+```bash
 --remove-enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string --remove-enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-enabled-tool='[{"accountConnector": "string", "config": [{"key": "string", "value": "string"}], "handle": "string", "tool": "string", "uriOverride": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-enabled-tool=path_to_file.(yaml|json)
 ```
 
@@ -220,19 +220,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 
@@ -250,19 +250,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --update-labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --update-labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --update-labels=path_to_file.(yaml|json)
 ```
 
@@ -274,19 +274,19 @@ Clear labels value and set to empty map.
 `--remove-labels` = `REMOVE_LABELS`  
 Remove existing value from map labels. Sets `remove_labels` value. `Shorthand Example:`
 
-```
+```bash
 --remove-labels=string,string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-labels=["string"]
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-labels=path_to_file.(yaml|json)
 ```
 

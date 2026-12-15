@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all gdaObservabilitySettings, run:
 
-```
+```bash
 gcloud gemini gda-observability-settings list
 ```
 

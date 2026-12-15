@@ -22,7 +22,7 @@ EXAMPLES
 
 To create the gibqObservabilitySetting, run:
 
-```
+```bash
 gcloud gemini gibq-observability-settings create
 ```
 
@@ -68,19 +68,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 

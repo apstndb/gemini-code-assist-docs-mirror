@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the loggingSetting, run:
 
-```
+```bash
 gcloud gemini logging-settings delete
 ```
 

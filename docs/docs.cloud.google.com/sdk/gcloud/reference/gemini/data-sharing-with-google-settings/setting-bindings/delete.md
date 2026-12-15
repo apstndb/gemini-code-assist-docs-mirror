@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the settingBinding, run:
 
-```
+```bash
 gcloud gemini data-sharing-with-google-settings setting-bindings delete
 ```
 

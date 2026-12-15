@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all operations, run:
 
-```
+```bash
 gcloud gemini operations list
 ```
 

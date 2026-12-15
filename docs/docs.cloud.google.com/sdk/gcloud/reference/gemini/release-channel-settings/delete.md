@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the releaseChannelSetting, run:
 
-```
+```bash
 gcloud gemini release-channel-settings delete
 ```
 

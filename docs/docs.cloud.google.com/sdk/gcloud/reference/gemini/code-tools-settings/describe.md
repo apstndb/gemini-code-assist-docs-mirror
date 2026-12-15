@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the codeToolsSetting, run:
 
-```
+```bash
 gcloud gemini code-tools-settings describe
 ```
 

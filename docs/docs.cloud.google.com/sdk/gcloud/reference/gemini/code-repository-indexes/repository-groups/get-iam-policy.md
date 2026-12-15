@@ -22,7 +22,7 @@ EXAMPLES
 
 To print the IAM policy for a target `my-repository-group` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups get-iam-policy my-repository-group --region=us-central1 --code-repository-index=my-index
 ```
 

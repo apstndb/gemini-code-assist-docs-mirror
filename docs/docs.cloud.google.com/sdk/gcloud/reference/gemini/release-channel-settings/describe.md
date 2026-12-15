@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the releaseChannelSetting, run:
 
-```
+```bash
 gcloud gemini release-channel-settings describe
 ```
 

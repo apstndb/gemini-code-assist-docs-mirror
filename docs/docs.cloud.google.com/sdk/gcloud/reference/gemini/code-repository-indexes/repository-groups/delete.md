@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete a repository group `my-repository-group` from a code repository index instance `my-instance` in project `my-project` and location `us-central1` with a fully qualified name, run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups delete my-repository-group --code-repository-index=my-instance --project=my-project
 ```
 

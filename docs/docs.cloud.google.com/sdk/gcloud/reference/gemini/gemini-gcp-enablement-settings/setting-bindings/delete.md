@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the settingBinding, run:
 
-```
+```bash
 gcloud gemini gemini-gcp-enablement-settings setting-bindings delete
 ```
 

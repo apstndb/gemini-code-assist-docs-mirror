@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete code repository index instance `my-instance` in project `my-project` and location `us-central1` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes delete my-instance --project=my-project --location=us-central1
 ```
 

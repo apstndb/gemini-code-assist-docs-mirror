@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all settingBindings, run:
 
-```
+```bash
 gcloud gemini code-tools-settings setting-bindings list
 ```
 

@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the geminiGcpEnablementSetting, run:
 
-```
+```bash
 gcloud gemini gemini-gcp-enablement-settings describe
 ```
 

@@ -27,7 +27,7 @@ After you set up your resources with CMEKs, the experience of accessing your cod
 
 2.  In the development environment where you set up the gcloud CLI, run the [`gcloud components update` command](https://docs.cloud.google.com/sdk/gcloud/reference/components/update) to make sure that you have updated all installed components of the [gcloud CLI](https://docs.cloud.google.com/sdk/gcloud) to the latest version.
 
-    ```
+    ```bash
     gcloud components update
     ```
 

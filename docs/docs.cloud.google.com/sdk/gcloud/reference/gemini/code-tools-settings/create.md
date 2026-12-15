@@ -22,7 +22,7 @@ EXAMPLES
 
 To create the codeToolsSetting, run:
 
-```
+```bash
 gcloud gemini code-tools-settings create
 ```
 
@@ -83,19 +83,19 @@ Overridden URI, if allowed by Tool.
 
 `Shorthand Example:`
 
-```
+```bash
 --enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string --enabled-tool=accountConnector=string,config=[{key=string,value=string}],handle=string,tool=string,uriOverride=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --enabled-tool='[{"accountConnector": "string", "config": [{"key": "string", "value": "string"}], "handle": "string", "tool": "string", "uriOverride": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --enabled-tool=path_to_file.(yaml|json)
 ```
 
@@ -112,19 +112,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 

@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the settingBinding, run:
 
-```
+```bash
 gcloud gemini release-channel-settings setting-bindings describe
 ```
 

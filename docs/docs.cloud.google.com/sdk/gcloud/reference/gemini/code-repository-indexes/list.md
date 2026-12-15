@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all code repository index instances in project `my-project` and location `us-central` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes list --project=my-project --location=us-central1
 ```
 

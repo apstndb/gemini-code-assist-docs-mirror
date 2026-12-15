@@ -109,18 +109,18 @@ The following table shows the types of generative AI assistance that are availab
 <li><a href="https://docs.cloud.google.com/gemini/docs/codeassist/write-code-gemini#get_code_completions">VS Code</a></li>
 <li><a href="https://developer.android.com/studio/gemini/overview">Android Studio</a></li>
 </ul></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Conversational assistant in your IDE <a href="https://docs.cloud.google.com/gemini/docs/discover/works#gemini-code-assist">using your opened files' context</a></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="odd">
 <th>Multi-IDE support (VS Code, <a href="https://docs.cloud.google.com/gemini/docs/codeassist/supported-languages#supported_ides">JetBrains IDEs such as IntelliJ and PyCharm</a> , Cloud Workstations)</th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Agentic chat</th>
@@ -129,8 +129,8 @@ The following table shows the types of generative AI assistance that are availab
 </tr>
 <tr class="odd">
 <th><p>Prompt Gemini to complete complex, multi-step tasks that use system tools and Model Context Protocol (MCP) servers. For more information, see <a href="https://docs.cloud.google.com/gemini/docs/codeassist/use-agentic-chat-pair-programmer">Use the Gemini Code Assist agent mode</a> .</p></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Gemini CLI quota</th>
@@ -142,8 +142,8 @@ The following table shows the types of generative AI assistance that are availab
 <strong>Important:</strong> Gemini CLI is not optimized for the latest Gemini models. For the best coding experience with Gemini models, use <a href="https://antigravity.google/product/antigravity-cli/">Antigravity CLI</a> .
 </blockquote>
 <p><a href="https://docs.cloud.google.com/gemini/docs/quotas">Quota</a> for using <a href="https://docs.cloud.google.com/gemini/docs/codeassist/gemini-cli">Gemini CLI</a> .</p></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Smart actions and commands</th>
@@ -152,8 +152,8 @@ The following table shows the types of generative AI assistance that are availab
 </tr>
 <tr class="odd">
 <th>Initiate smart actions by right-clicking selected code ( <a href="https://docs.cloud.google.com/gemini/docs/codeassist/write-code-gemini#use_smart_actions">VS Code</a> , <a href="https://docs.cloud.google.com/gemini/docs/codeassist/write-code-gemini#use_smart_actions">JetBrains IDEs such as IntelliJ and PyCharm</a> , <a href="https://docs.cloud.google.com/code/docs/shell/write-code-gemini#use_smart_actions">Cloud Shell Editor</a> , <a href="https://docs.cloud.google.com/workstations/docs/write-code-gemini#use_smart_actions">Cloud Workstations</a> , and <a href="https://developer.android.com/studio/gemini/overview">Android Studio</a> ). Initiate smart commands with the slash <code>/</code> on the quick pick bar either with or without selected code ( <a href="https://docs.cloud.google.com/gemini/docs/codeassist/write-code-gemini#generate_code_with_prompts">VS Code</a> , <a href="https://docs.cloud.google.com/code/docs/shell/write-code-gemini#use_smart_commands">Cloud Shell Editor</a> , and <a href="https://docs.cloud.google.com/workstations/docs/write-code-gemini#use_smart_commands">Cloud Workstations</a> ).</th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Intellectual property and compliance</th>
@@ -162,18 +162,18 @@ The following table shows the types of generative AI assistance that are availab
 </tr>
 <tr class="odd">
 <th><a href="https://docs.cloud.google.com/gemini/docs/discover/works">Source citations in your IDE and the Google Cloud console</a></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th><a href="https://docs.cloud.google.com/gemini/docs/discover/works#how-gemini-protects">IP indemnification</a></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="odd">
 <th><a href="https://docs.cloud.google.com/gemini/docs/configure-vpc-service-controls">VPC-SC and Private Google Access</a></th>
-<td></td>
-<td></td>
+<td>✓</td>
+<td>✓</td>
 </tr>
 <tr class="even">
 <th>Enterprise knowledge</th>
@@ -183,7 +183,7 @@ The following table shows the types of generative AI assistance that are availab
 <tr class="odd">
 <th><a href="https://docs.cloud.google.com/gemini/docs/codeassist/code-customization-overview">Customized code suggestions from your code bases in GitHub, GitLab, and Bitbucket in your IDE</a></th>
 <td></td>
-<td></td>
+<td>✓</td>
 </tr>
 </tbody>
 </table>
@@ -198,7 +198,7 @@ The following table shows the types of generative AI assistance in [Gemini Cloud
 
 | Gemini Cloud Assist assistance                                                                                                                                                                            | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| [Gemini Cloud Assist features](https://docs.cloud.google.com/cloud-assist/overview#ai-assistance) (including features available to all Google users and available to Gemini Code Assist Enterprise users) |                             |                               |
+| [Gemini Cloud Assist features](https://docs.cloud.google.com/cloud-assist/overview#ai-assistance) (including features available to all Google users and available to Gemini Code Assist Enterprise users) |                             | ✓                             |
 
 #### Gemini in Apigee
 
@@ -206,9 +206,9 @@ The following table shows the types of generative AI assistance with API develop
 
 | Gemini Code Assist for API management                                                                                                                                                                                                                                                     | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| [Create or edit OpenAPI specification](https://docs.cloud.google.com/apigee/docs/api-platform/local-development/vscode/develop-design-edit-apis#designing-apis-with-gemini-code-assist) using natural language prompts.                                                                   |                             |                               |
-| [Enterprise context](https://docs.cloud.google.com/apigee/docs/api-platform/local-development/vscode/develop-design-edit-apis#designing-apis-with-gemini-code-assist) used when creating or updating API specifications.                                                                  |                             |                               |
-| [Gemini Code Assist code explained for Apigee policies.](https://docs.cloud.google.com/apigee/docs/api-platform/develop/attaching-and-configuring-policies-management-ui#use-gemini-code-assist-code-explain) ( [Preview](https://docs.cloud.google.com/products#product-launch-stages) ) |                             |                               |
+| [Create or edit OpenAPI specification](https://docs.cloud.google.com/apigee/docs/api-platform/local-development/vscode/develop-design-edit-apis#designing-apis-with-gemini-code-assist) using natural language prompts.                                                                   |                             | ✓                             |
+| [Enterprise context](https://docs.cloud.google.com/apigee/docs/api-platform/local-development/vscode/develop-design-edit-apis#designing-apis-with-gemini-code-assist) used when creating or updating API specifications.                                                                  |                             | ✓                             |
+| [Gemini Code Assist code explained for Apigee policies.](https://docs.cloud.google.com/apigee/docs/api-platform/develop/attaching-and-configuring-policies-management-ui#use-gemini-code-assist-code-explain) ( [Preview](https://docs.cloud.google.com/products#product-launch-stages) ) |                             | ✓                             |
 
 #### Gemini in Application Integration
 
@@ -216,9 +216,9 @@ The following table shows the types of generative AI assistance in [Application 
 
 | Integration creation assist                                                                                                                                                                    | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| [AI-assisted visual editor for automation flow generation](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#create-an-integration)                         |                             |                               |
-| [Enterprise context embedded AI-assisted automation authoring](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#contextual-recommendations)                |                             |                               |
-| [Generative AI Automation flow documentation generation and refinement](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#generate-integration-description) |                             |                               |
+| [AI-assisted visual editor for automation flow generation](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#create-an-integration)                         |                             | ✓                             |
+| [Enterprise context embedded AI-assisted automation authoring](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#contextual-recommendations)                |                             | ✓                             |
+| [Generative AI Automation flow documentation generation and refinement](https://docs.cloud.google.com/application-integration/docs/build-integrations-gemini#generate-integration-description) |                             | ✓                             |
 
 #### Gemini in BigQuery features with Gemini Code Assist
 
@@ -226,7 +226,7 @@ The following table shows the types of generative AI assistance for BigQuery in 
 
 | Data insights                                                                                                                                                                            | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| [Data insights](https://docs.cloud.google.com/bigquery/docs/data-insights#insights-bigquery-table) provides an insightful library of queries generated from the metadata of your tables. |                             |                               |
+| [Data insights](https://docs.cloud.google.com/bigquery/docs/data-insights#insights-bigquery-table) provides an insightful library of queries generated from the metadata of your tables. | ✓                           | ✓                             |
 
 #### Gemini in Colab Enterprise
 
@@ -234,7 +234,7 @@ The following table shows the types of generative AI assistance for code in [Col
 
 | Notebook code assist                                                                                              | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |-------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| [Python code generation and completion in notebook](https://docs.cloud.google.com/colab/docs/use-code-completion) |                             |                               |
+| [Python code generation and completion in notebook](https://docs.cloud.google.com/colab/docs/use-code-completion) | ✓                           | ✓                             |
 
 #### Gemini in databases
 
@@ -242,9 +242,9 @@ The following table shows the types of generative AI assistance for coding in da
 
 | Generate SQL queries                                  | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |-------------------------------------------------------|-----------------------------|-------------------------------|
-| Write in natural language to generate SQL statements. |                             |                               |
-| Get contextual code that works with your schema.      |                             |                               |
-| Optimize and explain existing queries.                |                             |                               |
+| Write in natural language to generate SQL statements. | ✓                           | ✓                             |
+| Get contextual code that works with your schema.      | ✓                           | ✓                             |
+| Optimize and explain existing queries.                | ✓                           | ✓                             |
 
 #### Gemini in Firebase
 
@@ -252,19 +252,19 @@ The following table shows the types of generative AI assistance for application 
 
 | Chat AI assistance in the Firebase console                                                                                          | Gemini Code Assist Standard | Gemini Code Assist Enterprise |
 |-------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------------------------------|
-| Use deep knowledge, best practices, and troubleshooting expertise for Firebase products and services.                               |                             |                               |
-| Generate, refactor, and debug sample code for Firebase with natural language in chat.                                               |                             |                               |
-| Use natural language prompts to explain, generate, and transform code.                                                              |                             |                               |
+| Use deep knowledge, best practices, and troubleshooting expertise for Firebase products and services.                               | ✓                           | ✓                             |
+| Generate, refactor, and debug sample code for Firebase with natural language in chat.                                               | ✓                           | ✓                             |
+| Use natural language prompts to explain, generate, and transform code.                                                              | ✓                           | ✓                             |
 | App quality analysis                                                                                                                |                             |                               |
-| Summarize app crashes and provide insights and troubleshooting steps to help developers investigate and resolve app quality issues. |                             |                               |
-| Analyze existing code, identify potential issues, and suggest improvements.                                                         |                             |                               |
+| Summarize app crashes and provide insights and troubleshooting steps to help developers investigate and resolve app quality issues. | ✓                           | ✓                             |
+| Analyze existing code, identify potential issues, and suggest improvements.                                                         | ✓                           | ✓                             |
 | Firebase Cloud Messaging and In-App Messaging campaign summarization and insights                                                   |                             |                               |
-| Summarize and analyze your messaging campaigns, providing actionable recommendations to improve performance.                        |                             |                               |
+| Summarize and analyze your messaging campaigns, providing actionable recommendations to improve performance.                        | ✓                           | ✓                             |
 | Firebase Data Connect schema generation and data exploration                                                                        |                             |                               |
-| Generate database schemas with natural language.                                                                                    |                             |                               |
-| Generate GraphQL queries and mutations with natural language.                                                                       |                             |                               |
+| Generate database schemas with natural language.                                                                                    | ✓                           | ✓                             |
+| Generate GraphQL queries and mutations with natural language.                                                                       | ✓                           | ✓                             |
 | Contextual awareness                                                                                                                |                             |                               |
-| Use project and application context to guide conversational assistance, troubleshooting, and app quality analysis.                  |                             |                               |
+| Use project and application context to guide conversational assistance, troubleshooting, and app quality analysis.                  | ✓                           | ✓                             |
 
 ## Set up Gemini Code Assist
 

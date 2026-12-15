@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the codeToolsSetting, run:
 
-```
+```bash
 gcloud gemini code-tools-settings delete
 ```
 

@@ -22,7 +22,7 @@ EXAMPLES
 
 To create the settingBinding, run:
 
-```
+```bash
 gcloud gemini data-sharing-with-google-settings setting-bindings create
 ```
 
@@ -84,19 +84,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 

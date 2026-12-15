@@ -22,7 +22,7 @@ EXAMPLES
 
 To wait the operation, run:
 
-```
+```bash
 gcloud gemini operations wait
 ```
 

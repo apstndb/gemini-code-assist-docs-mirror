@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the operation, run:
 
-```
+```bash
 gcloud gemini operations delete
 ```
 

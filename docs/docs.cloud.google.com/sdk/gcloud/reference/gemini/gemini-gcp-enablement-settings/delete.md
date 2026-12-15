@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the geminiGcpEnablementSetting, run:
 
-```
+```bash
 gcloud gemini gemini-gcp-enablement-settings delete
 ```
 

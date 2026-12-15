@@ -24,7 +24,7 @@ EXAMPLES
 
 The following command will read an IAM policy defined in a JSON file 'policy.json' and set it for the repository group named 'my-repository-group':
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups set-iam-policy my-repository-group policy.json --region=us-central1 --code-repository-index=my-index
 ```
 

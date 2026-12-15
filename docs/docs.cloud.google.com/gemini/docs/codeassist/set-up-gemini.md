@@ -73,13 +73,13 @@ This section describes the steps required to enable the Gemini for Google Cloud 
 
 3.  Enable the Gemini for Google Cloud API for Gemini using the [`gcloud services enable` command](https://docs.cloud.google.com/sdk/gcloud/reference/services/enable) :
 
-    ```
+    ```bash
     gcloud services enable cloudaicompanion.googleapis.com
     ```
 
     If you want to enable the Gemini for Google Cloud API in a different Google Cloud project, add the `--project` parameter:
 
-    ```
+    ```bash
     gcloud services enable cloudaicompanion.googleapis.com --project PROJECT_ID
     ```
 

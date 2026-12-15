@@ -22,7 +22,7 @@ EXAMPLES
 
 To get the details of code repository index instance `my-instance` in project `my-project` and location `us-central` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes describe my-instance --project=my-project --location=us-central1
 ```
 

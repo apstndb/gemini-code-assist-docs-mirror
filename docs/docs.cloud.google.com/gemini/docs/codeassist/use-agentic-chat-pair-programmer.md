@@ -95,7 +95,7 @@ To configure the built-in tools available in agent mode, do the following:
 
 2.  To restrict agent tool use to a list of approved tools, add the following line to your Gemini settings JSON:
 
-    ```
+    ```json
     "coreTools": ["TOOL_NAME_1,TOOL_NAME_2"]
     ```
 
@@ -105,7 +105,7 @@ To configure the built-in tools available in agent mode, do the following:
 
 3.  To restrict agent tool use to specific tool commands, add the following line to your Gemini settings JSON:
 
-    ```
+    ```json
     "coreTools": ["TOOL_NAME(COMMAND)"]
     ```
 
@@ -116,7 +116,7 @@ To configure the built-in tools available in agent mode, do the following:
 
 4.  To exclude a tool from agent use, add the following line to your Gemini settings JSON:
 
-    ```
+    ```json
     "excludeTools": ["TOOL_NAME_1,TOOL_NAME_2"]
     ```
 
@@ -124,7 +124,7 @@ To configure the built-in tools available in agent mode, do the following:
 
 5.  To exclude a tool command from agent use, add the following line to your Gemini settings JSON:
 
-    ```
+    ```json
     "excludeTools": ["TOOL_NAME(COMMAND)"]
     ```
 
@@ -159,7 +159,7 @@ To make MCP servers available for use in agent mode, add the configuration for e
 
     The following example Gemini settings JSON file configures two remote Cloudflare MCP servers, a remote GitLab MCP server, and a local GitHub MCP server for use with Gemini Code Assist in VS Code.
 
-    ```
+    ```json
     {
       "mcpServers": {
         "github": {
@@ -201,7 +201,7 @@ To make MCP servers available for use in agent mode, add the configuration for e
 
     The following example `mcp.json` file configures two remote Cloudflare MCP servers, a remote GitLab MCP server, and a local GitHub MCP server for use with Gemini Code Assist in IntelliJ.
 
-    ```
+    ```json
     {
       "mcpServers": {
         "github": {
@@ -239,7 +239,7 @@ For MCP servers that require authentication, you can add them to your Gemini set
 
 The following example shows how to specify a personal access token for the GitHub local and remote MCP servers:
 
-```
+```json
 {
   "mcpServers": {
     "github-remote": {
@@ -267,7 +267,7 @@ For MCP servers that require authentication, you can add them to your `mcp.json`
 
 The following example adds a personal access token for the GitHub local server:
 
-```
+```json
 {
   "mcpServers": {
     "github-local": {
@@ -353,7 +353,7 @@ To configure yolo mode:
 
 2.  Add the following to your VS Code user settings JSON file:
 
-    ```
+    ```json
     //other settings...
 
     "geminicodeassist.agentYoloMode": true,

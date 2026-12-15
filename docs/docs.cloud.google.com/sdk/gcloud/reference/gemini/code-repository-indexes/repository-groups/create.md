@@ -22,7 +22,7 @@ EXAMPLES
 
 To create a repository group `my-repository-group` for a code repository index instance `my-instance` in project `my-project` and location `us-central1` with one Developer Connect repository and branch pattern `.*` , run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups create my-repository-group --code-repository-index=my-instance --project=my-project --location=us-central1 --repositories=branchPattern=.*,resource=developerconnect.googleapis.com/projects/<PROJECT>/locations/<LOCATION>/connections/<CONNECTION>/gitRepositoryLinks/<REPOSITORY>
 ```
 
@@ -30,7 +30,7 @@ Developer Connect Git repository resource must already exist. Refer to [Develope
 
 To create a repository group `my-repository-group` for a code repository index instance `my-instance` in project `my-project` and location `us-central1` with a fully qualified name, run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups create projects/my-project/locations/us-central1/codeRepositoryIndexes/my-instance/repositoryGroups/my-repository-group --repositories=branchPattern=.*,resource=developerconnect.googleapis.com/projects/<PROJECT>/locations/<LOCATION>/connections/<CONNECTION>/gitRepositoryLinks/<REPOSITORY>
 ```
 
@@ -38,7 +38,7 @@ Developer Connect Git repository resource must already exist. Refer to [Develope
 
 To create a repository group `my-repository-group` for a code repository index instance `my-instance` in project `my-project` and location `us-central1` with Developer Connect repositories defined in a separate file, run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups create my-repository-group --code-repository-index=my-instance --project=my-project --location=us-central1 --repositories=@/path/to/repositories.json
 ```
 
@@ -97,19 +97,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 
@@ -124,19 +124,19 @@ The DeveloperConnect repository full resource name, relative resource name or re
 
 `Shorthand Example:`
 
-```
+```bash
 --repositories=branchPattern=string,resource=string --repositories=branchPattern=string,resource=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --repositories='[{"branchPattern": "string", "resource": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --repositories=path_to_file.(yaml|json)
 ```
 
@@ -183,19 +183,19 @@ The type of the 3p resource.
 
 `Shorthand Example:`
 
-```
+```bash
 --resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string --resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --resources='[{"authConfig": {"apiToken": {"tokenSecretResource": "string", "username": "string"}}, "connection": "string", "sourceConfig": {"confluenceConfig": {"pageId": "string", "spaceKey": "string", "uri": "string"}}, "type": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --resources=path_to_file.(yaml|json)
 ```
 

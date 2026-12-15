@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the dataSharingWithGoogleSetting, run:
 
-```
+```bash
 gcloud gemini data-sharing-with-google-settings delete
 ```
 

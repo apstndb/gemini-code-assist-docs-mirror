@@ -34,13 +34,13 @@ The following instructions describe how to use the gcloud CLI to list the number
 
 1.  In a shell environment, ensure that you have updated all installed components of the [gcloud CLI](https://docs.cloud.google.com/sdk/gcloud) to the latest version:
 
-    ```
+    ```bash
     gcloud components update
     ```
 
 2.  Read the log entries for Gemini Code Assist users and usage:
 
-    ```
+    ```bash
     gcloud logging read 'resource.type=cloudaicompanion.googleapis.com/Instance labels.product=~"code_assist"' \
     --freshness 28d \
     --project PROJECT_ID \
@@ -147,7 +147,7 @@ This section describes how to create a log sink to export select log entries to 
 
 6.  Open the **Choose logs to include in sink** panel, and in the **Build inclusion filter** field, enter the following:
 
-    ```
+    ```bash
     resource.type="cloudaicompanion.googleapis.com/Instance" AND labels.product="code_assist"
     ```
 
@@ -175,7 +175,7 @@ Before using the following sample queries, you must obtain the fully qualified p
 
 #### List individual users by day
 
-```
+```sql
 SELECT DISTINCT labels.user_id as user, DATE(timestamp) as use_date
 FROM GENERATED_BIGQUERY_TABLE
 ORDER BY use_date
@@ -185,7 +185,7 @@ Replace ` GENERATED_BIGQUERY_TABLE ` with the fully qualified path of the BigQue
 
 #### List aggregate users by day
 
-```
+```sql
 SELECT COUNT(DISTINCT labels.user_id) as total_users, DATE(timestamp) as use_date
 FROM GENERATED_BIGQUERY_TABLE
 GROUP BY use_date
@@ -194,7 +194,7 @@ ORDER BY use_date
 
 #### List individual requests per day by user
 
-```
+```sql
 SELECT COUNT(*), DATE(timestamp) as use_date, labels.user_id as user
 FROM GENERATED_BIGQUERY_TABLE
 GROUP BY use_date, user
@@ -203,7 +203,7 @@ ORDER BY use_date
 
 #### List aggregate requests per day by date
 
-```
+```sql
 SELECT COUNT(*), DATE(timestamp) as use_date
 FROM GENERATED_BIGQUERY_TABLE
 GROUP BY use_date

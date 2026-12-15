@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all codeToolsSettings, run:
 
-```
+```bash
 gcloud gemini code-tools-settings list
 ```
 

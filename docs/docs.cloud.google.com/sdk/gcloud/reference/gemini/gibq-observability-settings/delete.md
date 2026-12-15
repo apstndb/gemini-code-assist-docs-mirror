@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the gibqObservabilitySetting, run:
 
-```
+```bash
 gcloud gemini gibq-observability-settings delete
 ```
 

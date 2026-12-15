@@ -22,7 +22,7 @@ EXAMPLES
 
 To list all gibqObservabilitySettings, run:
 
-```
+```bash
 gcloud gemini gibq-observability-settings list
 ```
 

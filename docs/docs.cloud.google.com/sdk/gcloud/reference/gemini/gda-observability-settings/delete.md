@@ -22,7 +22,7 @@ EXAMPLES
 
 To delete the gdaObservabilitySetting, run:
 
-```
+```bash
 gcloud gemini gda-observability-settings delete
 ```
 

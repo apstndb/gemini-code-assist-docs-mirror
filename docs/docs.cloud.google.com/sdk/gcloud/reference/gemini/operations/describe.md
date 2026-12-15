@@ -22,7 +22,7 @@ EXAMPLES
 
 To describe the operation, run:
 
-```
+```bash
 gcloud gemini operations describe
 ```
 

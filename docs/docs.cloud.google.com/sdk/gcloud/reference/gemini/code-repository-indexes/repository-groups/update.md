@@ -22,7 +22,7 @@ EXAMPLES
 
 To update repository group `my-repository-group` of code repository index instance `my-instance` in project `my-project` and location `us-central1` with a new branch pattern for one of the Git repositories, run:
 
-```
+```bash
 gcloud gemini code-repository-indexes repository-groups update my-repository-group --code-repository-index=my-instance --project=my-project --location=us-central1 --repositories=branchPattern=new_branch,resource=developerconnect.googleapis.com/projects/<PROJECT>/locations/<LOCATION>/connections/<CONNECTION>/gitRepositoryLinks/<REPOSITORY>
 ```
 
@@ -91,19 +91,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --labels=path_to_file.(yaml|json)
 ```
 
@@ -121,19 +121,19 @@ Values must contain only hyphens ( `-` ), underscores ( `_` ), lowercase charact
 
 `Shorthand Example:`
 
-```
+```bash
 --update-labels=string=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --update-labels='{"string": "string"}'
 ```
 
 `File Example:`
 
-```
+```bash
 --update-labels=path_to_file.(yaml|json)
 ```
 
@@ -145,19 +145,19 @@ Clear labels value and set to empty map.
 `--remove-labels` = `REMOVE_LABELS`  
 Remove existing value from map labels. Sets `remove_labels` value. `Shorthand Example:`
 
-```
+```bash
 --remove-labels=string,string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-labels=["string"]
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-labels=path_to_file.(yaml|json)
 ```
 
@@ -177,19 +177,19 @@ The DeveloperConnect repository full resource name, relative resource name or re
 
 `Shorthand Example:`
 
-```
+```bash
 --repositories=branchPattern=string,resource=string --repositories=branchPattern=string,resource=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --repositories='[{"branchPattern": "string", "resource": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --repositories=path_to_file.(yaml|json)
 ```
 
@@ -207,19 +207,19 @@ The DeveloperConnect repository full resource name, relative resource name or re
 
 `Shorthand Example:`
 
-```
+```bash
 --add-repositories=branchPattern=string,resource=string --add-repositories=branchPattern=string,resource=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --add-repositories='[{"branchPattern": "string", "resource": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --add-repositories=path_to_file.(yaml|json)
 ```
 
@@ -239,19 +239,19 @@ The DeveloperConnect repository full resource name, relative resource name or re
 
 `Shorthand Example:`
 
-```
+```bash
 --remove-repositories=branchPattern=string,resource=string --remove-repositories=branchPattern=string,resource=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-repositories='[{"branchPattern": "string", "resource": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-repositories=path_to_file.(yaml|json)
 ```
 
@@ -298,19 +298,19 @@ The type of the 3p resource.
 
 `Shorthand Example:`
 
-```
+```bash
 --resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string --resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --resources='[{"authConfig": {"apiToken": {"tokenSecretResource": "string", "username": "string"}}, "connection": "string", "sourceConfig": {"confluenceConfig": {"pageId": "string", "spaceKey": "string", "uri": "string"}}, "type": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --resources=path_to_file.(yaml|json)
 ```
 
@@ -355,19 +355,19 @@ The type of the 3p resource.
 
 `Shorthand Example:`
 
-```
+```bash
 --add-resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string --add-resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --add-resources='[{"authConfig": {"apiToken": {"tokenSecretResource": "string", "username": "string"}}, "connection": "string", "sourceConfig": {"confluenceConfig": {"pageId": "string", "spaceKey": "string", "uri": "string"}}, "type": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --add-resources=path_to_file.(yaml|json)
 ```
 
@@ -414,19 +414,19 @@ The type of the 3p resource.
 
 `Shorthand Example:`
 
-```
+```bash
 --remove-resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string --remove-resources=authConfig={apiToken={tokenSecretResource=string,username=string}},connection=string,sourceConfig={confluenceConfig={pageId=string,spaceKey=string,uri=string}},type=string
 ```
 
 `JSON Example:`
 
-```
+```bash
 --remove-resources='[{"authConfig": {"apiToken": {"tokenSecretResource": "string", "username": "string"}}, "connection": "string", "sourceConfig": {"confluenceConfig": {"pageId": "string", "spaceKey": "string", "uri": "string"}}, "type": "string"}]'
 ```
 
 `File Example:`
 
-```
+```bash
 --remove-resources=path_to_file.(yaml|json)
 ```
 

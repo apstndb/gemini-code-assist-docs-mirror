@@ -91,7 +91,7 @@ Select one of the following options:
 
 2.  In a shell environment, run the [`gcloud components update` command](https://docs.cloud.google.com/sdk/gcloud/reference/components/update) to verify that you have updated all installed components of the [gcloud CLI](https://docs.cloud.google.com/sdk/gcloud) to the latest version. For this step, you can install and initialize the gcloud CLI, or you can use [Cloud Shell Editor](https://docs.cloud.google.com/shell/docs) .
 
-    ```
+    ```bash
     gcloud components update
     ```
 
@@ -148,7 +148,7 @@ Select one of the following options:
 
     ### JSON
 
-    ```
+    ```json
     [
       {
           "resource": "REPOSITORY_RESOURCE_NAME", "branchPattern": "main|dev"
@@ -161,7 +161,7 @@ Select one of the following options:
 
     ### YAML
 
-    ```
+    ```yaml
     - resource: REPOSITORY_RESOURCE_NAME
       branchPattern: main|dev
 
@@ -173,7 +173,7 @@ Select one of the following options:
 
     ### JSON
 
-    ```
+    ```bash
     gcloud gemini code-repository-indexes repository-groups create REPOSITORY_GROUP \
         --project=PROJECT_ID \
         --location=REGION \
@@ -183,7 +183,7 @@ Select one of the following options:
 
     ### YAML
 
-    ```
+    ```bash
     gcloud gemini code-repository-indexes repository-groups create REPOSITORY_GROUP \
         --project=PROJECT_ID \
         --location=REGION \
@@ -205,7 +205,7 @@ Select one of the following options:
 
     1.  To bind an IAM policy for a project, in a shell environment, use the [`projects add-iam-policy-binding` command](https://docs.cloud.google.com/sdk/gcloud/reference/projects/add-iam-policy-binding) :
 
-        ```
+        ```bash
         gcloud projects add-iam-policy-binding PROJECT_ID \
             --member='PRINCIPAL' \
             --role='roles/cloudaicompanion.repositoryGroupsUser'
@@ -264,7 +264,7 @@ Select one of the following options:
 
 2.  Create an index. Code customization relies on an index to analyze and parse your repository for quicker code generation suggestions and lookups.
 
-    ```
+    ```terraform
     resource "google_gemini_code_repository_index" "example" {
       location = "REGION"
       code_repository_index_id = "INDEX_NAME"
@@ -292,7 +292,7 @@ Select one of the following options:
     - Link Git repos in the connection.
     - Get links' resource names, pick branch pattern to index for each link, and put it to one or multiple repository groups.
 
-    ```
+    ```terraform
     resource "google_gemini_repository_group" "example" {
       location = "REGION"
       code_repository_index = "INDEX_NAME"
@@ -316,7 +316,7 @@ Select one of the following options:
 
     ### JSON
 
-    ```
+    ```json
     [
       {
           "resource": "REPOSITORY_RESOURCE_NAME", "branchPattern": "main|dev"
@@ -329,7 +329,7 @@ Select one of the following options:
 
     ### YAML
 
-    ```
+    ```yaml
     - resource: REPOSITORY_RESOURCE_NAME
       branchPattern: main|dev
 
@@ -341,7 +341,7 @@ Select one of the following options:
 
     ### JSON
 
-    ```
+    ```bash
     gcloud gemini code-repository-indexes repository-groups create REPOSITORY_GROUP \
         --project=PROJECT_ID \
         --location=REGION \
@@ -351,7 +351,7 @@ Select one of the following options:
 
     ### YAML
 
-    ```
+    ```bash
     gcloud gemini code-repository-indexes repository-groups create REPOSITORY_GROUP \
         --project=PROJECT_ID \
         --location=REGION \
@@ -373,7 +373,7 @@ Select one of the following options:
 
     1.  To bind an IAM policy for a project, in a shell environment, use the [`projects add-iam-policy-binding` command](https://docs.cloud.google.com/sdk/gcloud/reference/projects/add-iam-policy-binding) :
 
-        ```
+        ```bash
         gcloud projects add-iam-policy-binding PROJECT_ID \
             --member='PRINCIPAL' \
             --role='roles/cloudaicompanion.repositoryGroupsUser'
@@ -391,7 +391,7 @@ Select one of the following options:
 
     You can create multiple repository groups and assign IAM roles to different IAM principals.
 
-    ```
+    ```terraform
       data "google_iam_policy" "foo" {
         binding {
           role = "roles/cloudaicompanion.repositoryGroupsUser"
@@ -420,7 +420,7 @@ Select one of the following options:
 
     You can also create a binding:
 
-    ```
+    ```terraform
       resource "google_gemini_repository_group_iam_binding" "foo" {
         project = "PROJECT_ID"
         location = "REGION"
